@@ -1,0 +1,10 @@
+# Large ML models
+*.h5
+*.pt
+*.pkl
+
+# Data
+data/
+*.csv
+*.zip
+
