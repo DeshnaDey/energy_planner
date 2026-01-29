@@ -1,0 +1,12 @@
+[
+  {
+    "building_id": "B001",
+    "solar_present": true,
+    "confidence": 0.92,
+    "panel_area_sq_m": 42.5,
+    "generation_kwh": 32.1,
+    "consumption_kwh": 21.8,
+    "surplus_kwh": 10.3,
+    "timestamp": "2026-01-24T14:05:00Z"
+  }
+]
